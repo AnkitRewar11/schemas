@@ -49,7 +49,7 @@ func TestMap(t *testing.T) {
 
 		for _, tc := range tests {
 			t.Run(tc.name, func(t *testing.T) {
-				var m Map
+				m := Map{"stale": "value"}
 				err := m.Scan(tc.input)
 				if tc.wantErr {
 					assert.Error(t, err)
